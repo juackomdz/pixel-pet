@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+build/icon.png
+.env-check.txt
+*.log
+.DS_Store
+
+.github
