@@ -100,7 +100,3 @@ administrador. Como alternativa, extrae el archivo `winCodeSign-2.6.0.7z` y deja
 - Sin firma de código, Windows SmartScreen puede mostrar una advertencia al instalar.
 - La app está pensada para Windows; en macOS/Linux algunas funciones (transparencia, clic a través,
   autostart) pueden comportarse distinto.
-
-## Licencia
-
-MIT.
